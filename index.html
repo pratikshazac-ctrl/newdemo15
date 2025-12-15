@@ -1,0 +1,214 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="pratiksha" content="width=device-width, initial-scale=1.0" />
+  <title>AWS Portfolio | Cloud Engineer</title>
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+    }
+
+    body {
+      background: #0f172a;
+      color: #e5e7eb;
+      line-height: 1.6;
+    }
+
+    header {
+      height: 100vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      text-align: center;
+      background: linear-gradient(135deg, #0f172a, #020617);
+    }
+
+    header h1 {
+      font-size: 3rem;
+      color: #38bdf8;
+    }
+
+    header p {
+      margin-top: 1rem;
+      font-size: 1.2rem;
+      color: #cbd5f5;
+    }
+
+    nav {
+      position: fixed;
+      top: 0;
+      width: 100%;
+      background: rgba(2, 6, 23, 0.9);
+      padding: 1rem 2rem;
+      display: flex;
+      justify-content: space-between;
+      z-index: 1000;
+    }
+
+    nav a {
+      color: #e5e7eb;
+      margin-left: 1.5rem;
+      text-decoration: none;
+      font-weight: 500;
+    }
+
+    nav a:hover {
+      color: #38bdf8;
+    }
+
+    section {
+      padding: 5rem 10%;
+    }
+
+    h2 {
+      font-size: 2.2rem;
+      margin-bottom: 1.5rem;
+      color: #38bdf8;
+    }
+
+    .about p {
+      max-width: 800px;
+      font-size: 1.05rem;
+    }
+
+    .skills {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 1.5rem;
+    }
+
+    .card {
+      background: #020617;
+      padding: 1.5rem;
+      border-radius: 12px;
+      border: 1px solid #1e293b;
+      transition: transform 0.3s, border 0.3s;
+    }
+
+    .card:hover {
+      transform: translateY(-8px);
+      border-color: #38bdf8;
+    }
+
+    .projects .card h3 {
+      margin-bottom: 0.5rem;
+      color: #f8fafc;
+    }
+
+    .projects .card p {
+      font-size: 0.95rem;
+      color: #cbd5f5;
+    }
+
+    .contact {
+      text-align: center;
+    }
+
+    .contact a {
+      display: inline-block;
+      margin-top: 1rem;
+      padding: 0.7rem 1.5rem;
+      border-radius: 30px;
+      background: #38bdf8;
+      color: #020617;
+      text-decoration: none;
+      font-weight: bold;
+    }
+
+    footer {
+      text-align: center;
+      padding: 2rem;
+      background: #020617;
+      font-size: 0.9rem;
+      color: #94a3b8;
+    }
+
+    @media (max-width: 768px) {
+      header h1 {
+        font-size: 2.2rem;
+      }
+
+      section {
+        padding: 4rem 6%;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <nav>
+    <strong>AWS Portfolio</strong>
+    <div>
+      <a href="#about">About</a>
+      <a href="#skills">Skills</a>
+      <a href="#projects">Projects</a>
+      <a href="#contact">Contact</a>
+    </div>
+  </nav>
+
+  <header>
+    <div>
+      <h1>Hi, I'm an AWS Cloud Engineer</h1>
+      <p>Building secure, scalable & cost‑effective cloud solutions</p>
+    </div>
+  </header>
+
+  <section id="about" class="about">
+    <h2>About Me</h2>
+    <p>
+      I am a passionate AWS Cloud Engineer with hands‑on experience in deploying,
+      managing, and automating cloud infrastructure using Amazon Web Services.
+      I focus on high availability, security best practices, and performance
+      optimization.
+    </p>
+  </section>
+
+  <section id="skills">
+    <h2>AWS Skills</h2>
+    <div class="skills">
+      <div class="card">EC2, AMI, Auto Scaling</div>
+      <div class="card">S3, Glacier, Storage Lifecycle</div>
+      <div class="card">VPC, Subnets, Route Tables</div>
+      <div class="card">IAM, Security Groups, NACL</div>
+      <div class="card">RDS, DynamoDB</div>
+      <div class="card">CloudWatch, CloudTrail</div>
+      <div class="card">Lambda, API Gateway</div>
+      <div class="card">CI/CD with CodePipeline</div>
+    </div>
+  </section>
+
+  <section id="projects" class="projects">
+    <h2>Projects</h2>
+    <div class="skills">
+      <div class="card">
+        <h3>Static Website Hosting</h3>
+        <p>Hosted a secure static website using S3, CloudFront, and Route 53.</p>
+      </div>
+      <div class="card">
+        <h3>Highly Available Web App</h3>
+        <p>Deployed EC2 instances with Auto Scaling and Application Load Balancer.</p>
+      </div>
+      <div class="card">
+        <h3>Serverless REST API</h3>
+        <p>Built a serverless backend using AWS Lambda, API Gateway, and DynamoDB.</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="contact" class="contact">
+    <h2>Contact</h2>
+    <p>Email: yourname@email.com</p>
+    <p>LinkedIn: linkedin.com/in/yourprofile</p>
+    <a href="mailto:yourname@email.com">Hire Me</a>
+  </section>
+
+  <footer>
+    © 2025 AWS Cloud Portfolio | Designed by You
+  </footer>
+
+</body>
+</html>
